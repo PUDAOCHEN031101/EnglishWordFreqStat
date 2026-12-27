@@ -72,7 +72,8 @@ def convert_files(folder_path, output_folder):
         else:
             print(f"Failed to convert {filename}")
 
-# Example usage
-source_folder = 'source_folder_path'  # Replace with your source folder path
-destination_folder = 'destination_folder_path'  # Replace with your destination folder path
-convert_files(source_folder, destination_folder)
+
+if __name__ == "__main__":
+    source_folder = 'source_folder_path'  # Replace with your source folder path
+    destination_folder = 'destination_folder_path'  # Replace with your destination folder path
+    convert_files(source_folder, destination_folder)

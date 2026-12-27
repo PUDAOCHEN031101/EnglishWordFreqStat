@@ -45,7 +45,8 @@ def convert_folder_to_docx_and_copy(folder_path, output_folder):
         else:
             print(f"Skipping {filename}: Unsupported file format")
 
-# Example usage
-source_folder = 'source_folder_path'  # Replace with your source folder path
-destination_folder = 'destination_folder_path'  # Replace with your destination folder path
-convert_folder_to_docx_and_copy(source_folder, destination_folder)
+
+if __name__ == "__main__":
+    source_folder = 'source_folder_path'  # Replace with your source folder path
+    destination_folder = 'destination_folder_path'  # Replace with your destination folder path
+    convert_folder_to_docx_and_copy(source_folder, destination_folder)

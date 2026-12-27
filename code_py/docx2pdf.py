@@ -46,7 +46,8 @@ def process_files(source_folder, destination_folder):
             shutil.copy2(file_path, os.path.join(destination_folder, filename))
             print(f"Copied {filename} to {destination_folder}")
 
-# Example usage
-source_folder = 'source_folder_path'  # Replace with your source folder path
-destination_folder = 'destination_folder_path'  # Replace with your destination folder path
-process_files(source_folder, destination_folder)
+
+if __name__ == "__main__":
+    source_folder = 'source_folder_path'  # Replace with your source folder path
+    destination_folder = 'destination_folder_path'  # Replace with your destination folder path
+    process_files(source_folder, destination_folder)

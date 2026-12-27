@@ -43,7 +43,8 @@ def extract_and_rename_files(folder_path):
         os.rename(file_path, new_file_path)
         print(f"Renamed '{filename}' to '{new_filename}'")
 
-# 使用示例
-folder_path = 'source_folder_path'  # 替换为源文件夹路径
-delete_cfg_files(folder_path)  # 首先删除所有的.cfg文件
-extract_and_rename_files(folder_path)  # 然后进行文件重命名
+
+if __name__ == "__main__":
+    folder_path = 'source_folder_path'  # 替换为源文件夹路径
+    delete_cfg_files(folder_path)  # 首先删除所有的.cfg文件
+    extract_and_rename_files(folder_path)  # 然后进行文件重命名
